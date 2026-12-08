@@ -49,15 +49,31 @@
     {
       "ID": "1",
       "name": "channel_1",
-      "type": "quantum",
+      "type": "heraldedconnection",
       "direction": "in",
       "wavelength": {"value": 1550,  "unit": "nm"},
       "power": -3.2,
       "neighbor": {
-        "idRef": "urn:quant-net:LBNL-SWITCH:*:21",
-        "systemRef": "LBNL-SWITCH",
-        "channelRef": "21",
-        "type": "OpticalSwitch"
+        "idRef": "urn:quant-net:ALICE:1",
+        "systemRef": "ALICE",
+        "channelRef": "1",
+        "type": "QNode",
+        "loss": {"value": 5,  "unit": "dB"}
+      }
+    },
+    {
+      "ID": "2",
+      "name": "channel_2",
+      "type": "classicaldirectConnection",
+      "direction": "in",
+      "wavelength": {"value": 1550,  "unit": "nm"},
+      "power": -3.2,
+      "neighbor": {
+        "idRef": "urn:quant-net:ALICE:2",
+        "systemRef": "ALICE",
+        "channelRef": "2",
+        "type": "QNode",
+        "loss": {"value": 5,  "unit": "dB"}
       }
     }
   ]

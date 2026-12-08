@@ -11,11 +11,11 @@
     "channels": [
         {
             "ID": "1",
-            "name": "channel_11",
-            "type": "classic_photon_gen",
+            "name": "channel_1",
+            "type": "quantum",
             "direction": "in",
             "wavelength": {
-                "value": 1000,
+                "value": 1550,
                 "unit": "nm"
             },
             "power": 2.3,
@@ -33,10 +33,10 @@
         {
             "ID": "2",
             "name": "channel_2",
-            "type": "classic_bsm_result",
+            "type": "classic_clk",
             "direction": "out",
             "wavelength": {
-                "value": 1310,
+                "value": 1520,
                 "unit": "nm"
             },
             "power": 1.4,
@@ -54,10 +54,10 @@
         {
             "ID": "3",
             "name": "channel_3",
-            "type": "classic_clk",
+            "type": "classic_bsm_result",
             "direction": "out",
             "wavelength": {
-                "value": 1310,
+                "value": 1530,
                 "unit": "nm"
             },
             "power": 4.4,
@@ -75,10 +75,10 @@
         {
             "ID": "4",
             "name": "channel_4",
-            "type": "quantum",
+            "type": "classic_photon_gen",
             "direction": "in",
             "wavelength": {
-                "value": 1550,
+                "value": 1540,
                 "unit": "nm"
             },
             "power": -3.2,
@@ -99,7 +99,7 @@
             "type": "quantum",
             "direction": "out",
             "wavelength": {
-                "value": 1000,
+                "value": 1550,
                 "unit": "nm"
             },
             "power": 2.3,
@@ -120,7 +120,7 @@
             "type": "quantum",
             "direction": "out",
             "wavelength": {
-                "value": 1000,
+                "value": 1550,
                 "unit": "nm"
             },
             "power": 2.3,

@@ -15,31 +15,31 @@
     "detectorSettings": [
       {
         "name": "detector_1",
-	"efficiency": "0.99",
-	"darkCount": "1",
-	"countRate": {"value": 1000,  "unit": "Hz"},
-	"timeResolution": {"value": 100,  "unit": "ns"}
+        "efficiency": "0.99",
+        "darkCount": "1",
+        "countRate": {"value": 1000,  "unit": "Hz"},
+        "timeResolution": {"value": 100,  "unit": "ns"}
       },
       {
         "name": "detector_2",
-	"efficiency": "0.99",
-	"darkCount": "1",
-	"countRate": {"value": 1000,  "unit": "Hz"},
-	"timeResolution": {"value": 100,  "unit": "ns"}
+        "efficiency": "0.99",
+        "darkCount": "1",
+        "countRate": {"value": 1000,  "unit": "Hz"},
+        "timeResolution": {"value": 100,  "unit": "ns"}
       },
       {
         "name": "detector_3",
-	"efficiency": "0.99",
-	"darkCount": "1",
-	"countRate": {"value": 1000,  "unit": "Hz"},
-	"timeResolution": {"value": 100,  "unit": "ns"}
+        "efficiency": "0.99",
+        "darkCount": "1",
+        "countRate": {"value": 1000,  "unit": "Hz"},
+        "timeResolution": {"value": 100,  "unit": "ns"}
       },
       {
         "name": "detector_4",
-	"efficiency": "0.99",
-	"darkCount": "1",
-	"countRate": {"value": 1000,  "unit": "Hz"},
-	"timeResolution": {"value": 100,  "unit": "ns"}
+        "efficiency": "0.99",
+        "darkCount": "1",
+        "countRate": {"value": 1000,  "unit": "Hz"},
+        "timeResolution": {"value": 100,  "unit": "ns"}
       }
     ]
   },
@@ -53,9 +53,9 @@
       "power": -3.2,
       "neighbor": {
         "idRef": "urn:quant-net:UCB-SWITCH:*:22",
-	    "systemRef": "LBNL-SWITCH",
+        "systemRef": "UCB-SWITCH",
         "channelRef": "22",
-	    "type": "OpticalSwitch"
+        "type": "OpticalSwitch"
       }
     }
   ]
