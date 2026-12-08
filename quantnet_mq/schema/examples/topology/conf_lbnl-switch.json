@@ -20,8 +20,8 @@
         "idRef": "urn:quant-net:LBNL-BSM:*:1",
         "systemRef": "LBNL-BSM",
         "channelRef": "1",
-	"type": "BSMNode",
-	"loss": {"value": 0, "unit": "dB"}
+        "type": "BSMNode",
+        "loss": {"value": 0, "unit": "dB"}
       }
     },
     {
@@ -35,8 +35,8 @@
         "idRef": "urn:quant-net:LBNL-BSM:*:2",
         "systemRef": "LBNL-BSM",
         "channelRef": "2",
-	"type": "BSMNode",
-	"loss": {"value": 0, "unit": "dB"}
+        "type": "BSMNode",
+        "loss": {"value": 0, "unit": "dB"}
       }
     },
     {
@@ -48,10 +48,10 @@
       "power": 4.4,
       "neighbor": {
         "idRef": "urn:quant-net:LBNL-BSM:*:3",
-	"systemRef": "LBNL-BSM",
+        "systemRef": "LBNL-BSM",
         "channelRef": "3",
         "type": "BSMNode",
-	"loss": {"value": 0, "unit": "dB"}
+        "loss": {"value": 0, "unit": "dB"}
       }
     },
     {
@@ -63,10 +63,10 @@
       "power": -3.2,
       "neighbor": {
         "idRef": "urn:quant-net:LBNL-BSM:*:4",
-	"systemRef": "LBNL-BSM",
+        "systemRef": "LBNL-BSM",
         "channelRef": "4",
-	"type": "BSMNode",
-	"loss": {"value": 0, "unit": "dB"}
+        "type": "BSMNode",
+        "loss": {"value": 0, "unit": "dB"}
       }
     },
     {
@@ -78,70 +78,70 @@
       "power": -3.2,
       "neighbor": {
         "idRef": "urn:quant-net:LBNL-BSM:*:5",
-	"systemRef": "LBNL-BSM",
+        "systemRef": "LBNL-BSM",
         "channelRef": "5",
-	"type": "BSMNode",
-	"loss": {"value": 0, "unit": "dB"}
+        "type": "BSMNode",
+        "loss": {"value": 0, "unit": "dB"}
       }
     },
     {
       "ID": "1",
-      "name": "channel_11",
-      "type": "classic_photon_gen",
+      "name": "channel_1",
+      "type": "quantum",
       "direction": "in",
-      "wavelength": {"value": 1000,  "unit": "nm"},
+      "wavelength": {"value": 1550,  "unit": "nm"},
       "power": 2.3,
       "neighbor": {
         "idRef": "urn:quant-net:LBNL-Q:*:1",
         "systemRef": "LBNL-Q",
         "channelRef": "1",
-	"type": "QNode",
-	"loss": {"value": 0, "unit": "dB"}
+        "type": "QNode",
+        "loss": {"value": 0, "unit": "dB"}
       }
     },
     {
       "ID": "2",
       "name": "channel_2",
-      "type": "classic_bsm_result",
+      "type": "classic_clk",
       "direction": "out",
-      "wavelength": {"value": 1310,  "unit": "nm"},
+      "wavelength": {"value": 1520,  "unit": "nm"},
       "power": 1.4,
       "neighbor": {
         "idRef": "urn:quant-net:LBNL-Q:*:2",
         "systemRef": "LBNL-Q",
         "channelRef": "2",
-	"type": "QNode",
-	"loss": {"value": 0, "unit": "dB"}
+        "type": "QNode",
+        "loss": {"value": 0, "unit": "dB"}
       }
     },
     {
       "ID": "3",
       "name": "channel_3",
-      "type": "classic_clk",
+      "type": "classic_bsm_result",
       "direction": "out",
-      "wavelength": {"value": 1310,  "unit": "nm"},
+      "wavelength": {"value": 1530,  "unit": "nm"},
       "power": 4.4,
       "neighbor": {
         "idRef": "urn:quant-net:LBNL-Q:*:3",
-	"systemRef": "LBNL-Q",
+        "systemRef": "LBNL-Q",
         "channelRef": "3",
         "type": "QNode",
-	"loss": {"value": 0, "unit": "dB"}
+        "loss": {"value": 0, "unit": "dB"}
       }
     },
     {
       "ID": "4",
       "name": "channel_4",
-      "type": "quantum",
+      "type": "classic_photon_gen",
       "direction": "in",
-      "wavelength": {"value": 1310,  "unit": "nm"},
+      "wavelength": {"value": 1540,  "unit": "nm"},
       "power": -3.2,
       "neighbor": {
         "idRef": "urn:quant-net:LBNL-Q:*:4",
-	"systemRef": "LBNL-Q",
+        "systemRef": "LBNL-Q",
         "channelRef": "4",
-	"type": "QNode",
-	"loss": {"value": 0, "unit": "dB"}
+        "type": "QNode",
+        "loss": {"value": 0, "unit": "dB"}
       }
     },
     {
@@ -149,14 +149,14 @@
       "name": "channel_21",
       "type": "quantum",
       "direction": "out",
-      "wavelength": {"value": 1000,  "unit": "nm"},
+      "wavelength": {"value": 1550,  "unit": "nm"},
       "power": 2.3,
       "neighbor": {
         "idRef": "urn:quant-net:LBNL-M:*:1",
         "systemRef": "LBNL-M",
         "channelRef": "1",
-	"type": "MNode",
-	"loss": {"value": 0, "unit": "dB"}
+        "type": "MNode",
+        "loss": {"value": 0, "unit": "dB"}
       }
     },
     {
@@ -170,8 +170,8 @@
         "idRef": "urn:quant-net:UCB-SWITCH:*:99",
         "systemRef": "UCB-SWITCH",
         "channelRef": "99",
-	"type": "OpticalSwitch",
-	"loss": {"value": 0, "unit": "dB"}
+        "type": "OpticalSwitch",
+        "loss": {"value": 0, "unit": "dB"}
       }
     },
     {
@@ -185,8 +185,8 @@
         "idRef": "urn:quant-net:UCB-SWITCH:*:100",
         "systemRef": "UCB-SWITCH",
         "channelRef": "100",
-	"type": "OpticalSwitch",
-	"loss": {"value": 0, "unit": "dB"}
+        "type": "OpticalSwitch",
+        "loss": {"value": 0, "unit": "dB"}
       }
     }
   ]

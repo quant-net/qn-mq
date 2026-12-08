@@ -89,7 +89,7 @@
       "wavelength": {"value": 1550,  "unit": "nm"},
       "power": 12.1,
       "neighbor": {
-        "idRef": "urn:quant-net:BOB:1",
+        "idRef": "urn:quant-net:BOB:2",
         "systemRef": "BOB",
         "channelRef": "2",
         "loss": {"value": 5,  "unit": "dB"}

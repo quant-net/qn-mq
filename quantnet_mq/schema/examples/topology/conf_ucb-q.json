@@ -79,7 +79,7 @@
       "wavelength": {"value": 1550,  "unit": "nm"},
       "power": 12.1,
       "neighbor": {
-        "idRef": "urn:quant-net:UCB-SWITCH:1",
+        "idRef": "urn:quant-net:UCB-SWITCH:*:1",
         "systemRef": "UCB-SWITCH",
         "channelRef": "1",
         "loss": {"value": 5,  "unit": "dB"}
@@ -93,7 +93,7 @@
       "wavelength": {"value": 1520,  "unit": "nm"},
       "power": -3.2,
       "neighbor": {
-        "idRef": "urn:quant-net:UCB-SWITCH:2",
+        "idRef": "urn:quant-net:UCB-SWITCH:*:2",
         "systemRef": "UCB-SWITCH",
         "channelRef": "2",
         "loss": {"value": 5,  "unit": "dB"}
@@ -107,7 +107,7 @@
       "wavelength": {"value": 1530,  "unit": "nm"},
       "power": -4.7,
       "neighbor": {
-        "idRef": "urn:quant-net:UCB-SWITCH:3",
+        "idRef": "urn:quant-net:UCB-SWITCH:*:3",
         "systemRef": "UCB-SWITCH",
         "channelRef": "3",
         "loss": {"value": 5,  "unit": "dB"}
@@ -121,7 +121,7 @@
       "wavelength": {"value": 1540,  "unit": "nm"},
       "power": -3.2,
       "neighbor": {
-        "idRef": "urn:quant-net:UCB-SWITCH:4",
+        "idRef": "urn:quant-net:UCB-SWITCH:*:4",
         "systemRef": "UCB-SWITCH",
         "channelRef": "4",
         "loss": {"value": 5,  "unit": "dB"}

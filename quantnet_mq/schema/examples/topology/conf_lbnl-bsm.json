@@ -15,31 +15,31 @@
     "detectorSettings": [
       {
         "name": "detector_1",
-	"efficiency": "0.99",
-	"darkCount": "1",
-	"countRate": {"value": 1000,  "unit": "Hz"},
-	"timeResolution": {"value": 100,  "unit": "ns"}
+        "efficiency": "0.99",
+        "darkCount": "1",
+        "countRate": {"value": 1000,  "unit": "Hz"},
+        "timeResolution": {"value": 100,  "unit": "ns"}
       },
       {
         "name": "detector_2",
-	"efficiency": "0.99",
-	"darkCount": "1",
-	"countRate": {"value": 1000,  "unit": "Hz"},
-	"timeResolution": {"value": 100,  "unit": "ns"}
+        "efficiency": "0.99",
+        "darkCount": "1",
+        "countRate": {"value": 1000,  "unit": "Hz"},
+        "timeResolution": {"value": 100,  "unit": "ns"}
       },
       {
         "name": "detector_3",
-	"efficiency": "0.99",
-	"darkCount": "1",
-	"countRate": {"value": 1000,  "unit": "Hz"},
-	"timeResolution": {"value": 100,  "unit": "ns"}
+        "efficiency": "0.99",
+        "darkCount": "1",
+        "countRate": {"value": 1000,  "unit": "Hz"},
+        "timeResolution": {"value": 100,  "unit": "ns"}
       },
       {
         "name": "detector_4",
-	"efficiency": "0.99",
-	"darkCount": "1",
-	"countRate": {"value": 1000,  "unit": "Hz"},
-	"timeResolution": {"value": 100,  "unit": "ns"}
+        "efficiency": "0.99",
+        "darkCount": "1",
+        "countRate": {"value": 1000,  "unit": "Hz"},
+        "timeResolution": {"value": 100,  "unit": "ns"}
       }
     ]
   },
@@ -55,7 +55,7 @@
         "idRef": "urn:quant-net:LBNL-SWITCH:*:11",
         "systemRef": "LBNL-SWITCH",
         "channelRef": "11",
-	"type": "OpticalSwitch"
+        "type": "OpticalSwitch"
       }
     },
     {
@@ -69,7 +69,7 @@
         "idRef": "urn:quant-net:LBNL-SWITCH:*:12",
         "systemRef": "LBNL-SWITCH",
         "channelRef": "12",
-	"type": "OpticalSwitch"
+        "type": "OpticalSwitch"
       }
     },
     {
@@ -81,7 +81,7 @@
       "power": 4.4,
       "neighbor": {
         "idRef": "urn:quant-net:LBNL-SWITCH:*:13",
-	"systemRef": "LBNL-SWITCH",
+        "systemRef": "LBNL-SWITCH",
         "channelRef": "13",
         "type": "OpticalSwitch"
       }
@@ -95,9 +95,9 @@
       "power": -3.2,
       "neighbor": {
         "idRef": "urn:quant-net:LBNL-SWITCH:*:14",
-	"systemRef": "LBNL-SWITCH",
+        "systemRef": "LBNL-SWITCH",
         "channelRef": "14",
-	"type": "OpticalSwitch"
+        "type": "OpticalSwitch"
       }
     },
     {
@@ -109,9 +109,9 @@
       "power": -3.2,
       "neighbor": {
         "idRef": "urn:quant-net:LBNL-SWITCH:*:15",
-	"systemRef": "LBNL-SWITCH",
+        "systemRef": "LBNL-SWITCH",
         "channelRef": "15",
-	"type": "OpticalSwitch"
+        "type": "OpticalSwitch"
       }
     }
   ]
